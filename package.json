@@ -1,0 +1,14 @@
+
+{
+  "name": "adk-multi-agent-assistant",
+  "version": "1.0.0",
+  "scripts": {
+    "start:server": "cd server && node index.js",
+    "start:client": "cd client && npm run dev",
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "setup": "node database/init.js"
+  },
+  "dependencies": {
+    "sqlite3": "^5.1.7"
+  }
+}
